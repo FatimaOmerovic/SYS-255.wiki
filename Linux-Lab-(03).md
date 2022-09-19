@@ -2,6 +2,7 @@ In this lab, we added a privileged user, tested our network, remote accessed fro
 
 
 https://man7.org/linux/man-pages/man1/ls.1.html
+
 -t = sort by time 
 
 -d = lists the directories
