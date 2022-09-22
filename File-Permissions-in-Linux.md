@@ -9,3 +9,5 @@ adjust the rwx directory: "chmod +rwx" or -rwx..
 file permission for user, groups and other: "setfacl -m u:username:rwx myfolder"
 
 create a file in a folder: "echo "user file" > /groupname/.txtfile"
+
+switch to different user: su - username
