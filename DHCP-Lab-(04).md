@@ -1,4 +1,5 @@
 In this lab, I downloaded puTTY to access my CentOS server. We configured the DHCP services and started off by doing 'sudo -i' to get to root. To open the file I typed, 'vi /etc/dhcp//dhcpd.conf' and it pulled up a text box that I was able to edit and I added things like the image below.
+
 ![](https://i.gyazo.com/cff80f3181423c007c65d4fc1540323f.png)
 
 Explore 3 other items related to DHCP, and dig into their related Wireshark captured packets.
