@@ -13,4 +13,5 @@ DNS - Domain name system: Translates domain names into IP addresses and then DHC
 * https://www.youtube.com/watch?v=qYh6k-S5xC4
 
 TTL - Time to live: "If your DHCP server is 10 or more hops away, the TTL will expire in transit and the DHCP discovery packets gets dropped." 
+
 SOURCE: https://kb.vmware.com/s/article/71328#:~:text=Distributed%20logical%20router%20sets%20an,DHCP%20discovery%20packets%20gets%20dropped.
