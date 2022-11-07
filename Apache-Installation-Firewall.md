@@ -1,1 +1,1 @@
-dewe
+In this lab we added http/https services to our firewall by command: "firewall-cmd --add-service=https --permanent" reloaded and then did --list-all. We also browsed ourselves by our hostname and I made the mistake of browsing by https instead of http which led me to run into an error. We mixed around with some PHP code and made it print out 1-10 on our web pages. 
